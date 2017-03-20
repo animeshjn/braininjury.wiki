@@ -4,6 +4,8 @@ App can be found in the playStore Now https://play.google.com/store/apps/details
 
 ![screenshot1](https://lh3.googleusercontent.com/_JScHmNDzZXlaWby-d5VR0JmEla4cV-nfi4I9-DsZ9e4gBV7xmahiXYJW6jv_CJZmHE=h310-rw)
 
+![screen-2](https://lh3.googleusercontent.com/_JScHmNDzZXlaWby-d5VR0JmEla4cV-nfi4I9-DsZ9e4gBV7xmahiXYJW6jv_CJZmHE=h900-rw)
 
+![screen-3](https://lh3.googleusercontent.com/PFvBzYSGnC3BjsLmw2LMvtQLzMmZAFLFzTgSksNorVPKDP2xHualLdTKB_KC3xY_hg=h900-rw)
 
 
